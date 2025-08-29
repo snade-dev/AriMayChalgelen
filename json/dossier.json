@@ -1,0 +1,20 @@
+{
+  "Dossier": {
+    "nom": "Lamine",
+    "antecedents": [
+      "Hypertension artérielle depuis 2018",
+      "Appendicectomie en 2015",
+      "Allergie aux pollens"
+    ],
+    "allergies": [
+      "Gluten",
+      "Noix",
+      "Pollens"
+    ],
+    "traitements": [
+      "Paracetamol 5mg, 1 fois par jour",
+      "doliprane D, 1 comprimé par jour"
+    ]
+  }
+  }
+  

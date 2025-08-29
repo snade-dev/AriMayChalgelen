@@ -1,0 +1,21 @@
+{
+    "recommandations": 
+        [
+            { "id": 1,  "categorie": "Sommeil",            "conseil": "Garde des heures de coucher et de lever régulières." },
+            { "id": 2,  "categorie": "Sommeil",            "conseil": "Évite les écrans 60 minutes avant de dormir." },
+            { "id": 3,  "categorie": "Sommeil",            "conseil": "Crée une routine apaisante (lecture, respiration, douche tiède)." },
+            { "id": 4,  "categorie": "Sommeil",            "conseil": "Garde la chambre sombre, silencieuse et fraîche (17–19°C)." },
+          
+            { "id": 5,  "categorie": "Nutrition",          "conseil": "Bois ~1,5 à 2 L d’eau par jour, par petites prises." },
+            { "id": 6,  "categorie": "Nutrition",          "conseil": "Remplis la moitié de l’assiette de légumes à chaque repas." },
+            { "id": 7,  "categorie": "Nutrition",          "conseil": "Privilégie les céréales complètes et les protéines maigres." },
+            { "id": 8,  "categorie": "Nutrition",          "conseil": "Limite sucre ajouté, sel et aliments ultra-transformés." },
+          
+            { "id": 9,  "categorie": "Activité physique",  "conseil": "Marche rapide 30 min/jour ou 150 min/semaine au total." },
+            { "id": 10, "categorie": "Activité physique",  "conseil": "Prends les escaliers et fais de courtes pauses actives." },
+            { "id": 11, "categorie": "Activité physique",  "conseil": "Renforcement musculaire 2 jours/semaine (poids du corps)." },
+            { "id": 12, "categorie": "Activité physique",  "conseil": "Étirements légers 5–10 min après l’effort pour récupérer." }
+          ]
+          
+  }
+  
